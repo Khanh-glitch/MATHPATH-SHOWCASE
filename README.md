@@ -29,7 +29,7 @@ The design separates navigation from feedback. The seven-stage path answers *whe
 
 ## What I worked on
 
-**Quốc Khánh Lê** · Learning path design and web product development
+**Lê Quốc Khánh** · Learning path design and web product development
 
 - Designed the seven-stage learning flow and the Living Board.
 - Developed mastery progression and server-side answer checking.
