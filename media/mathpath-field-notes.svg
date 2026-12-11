@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="445" viewBox="0 0 1152 445" role="img" aria-labelledby="t d">
+  <title id="t">MathPath, the living workbook</title><desc id="d">Seven marked stops on an angular route drawn over a dark green drafting board.</desc>
+  <defs>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#183f35"/><stop offset="1" stop-color="#102921"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#b1d7be" stroke-opacity=".14"/></pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1H6" stroke="#a79568" stroke-opacity=".13"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1152" height="445" rx="10" fill="url(#board)"/>
+  <path d="M533 42h571v357H533z" fill="url(#grid)"/>
+  <path d="M27 25h1098v395H27z" fill="none" stroke="#9ecab2" stroke-opacity=".37"/>
+  <path d="M27 75h1098M533 75v345M27 365h1098" fill="none" stroke="#9ecab2" stroke-opacity=".25"/>
+  <path d="M445 365h88v55h-88z" fill="url(#lines)"/>
+  <g font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#b8dac5">
+    <text x="53" y="57">FIELD NOTES &#183; 01</text><text x="1097" y="57" text-anchor="end">THE LIVING WORKBOOK</text>
+    <text x="54" y="400">PATH / PRACTICE / MASTERY</text><text x="1079" y="400" text-anchor="end">01X &#8722; 07Y</text>
+  </g>
+  <rect x="55" y="109" width="204" height="29" rx="3" fill="#dba46b"/><text x="69" y="129" fill="#142d24" font-family="Consolas,monospace" font-size="15" font-weight="bold" letter-spacing="1.35">MATHEMATICS / WEB</text>
+  <text x="53" y="234" fill="#f3efdb" font-family="Georgia,serif" font-weight="bold" font-size="77" letter-spacing="-2">MathPath</text>
+  <text x="58" y="277" fill="#b9deca" font-family="Georgia,serif" font-size="25">Make the next move visible.</text>
+  <text x="59" y="328" fill="#dba46b" font-family="Consolas,monospace" font-size="16" letter-spacing="2.65">SEVEN STAGES &#8594; ONE NEXT STEP</text>
+  <path d="M561 328H1082 M595 340V91" fill="none" stroke="#a6d5ba" stroke-opacity=".46" stroke-width="1.5"/>
+  <path d="M599 300l76-35 74 15 74-81 71-20 70-13 88-57" fill="none" stroke="#dba46b" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M1052 109h-25m25 0v25" fill="none" stroke="#dba46b" stroke-width="1.5" stroke-opacity=".62"/>
+  <g fill="#19382d" stroke="#e3bc88" stroke-width="2.8">
+    <circle cx="599" cy="300" r="6"/><circle cx="675" cy="265" r="6"/><circle cx="749" cy="280" r="6"/><circle cx="823" cy="199" r="6"/><circle cx="894" cy="179" r="6"/><circle cx="964" cy="166" r="6"/><circle cx="1052" cy="109" r="8" fill="#e3bc88"/>
+  </g>
+  <g fill="#e3bc88" font-family="Consolas,monospace" font-size="13">
+    <text x="601" y="291">01</text><text x="677" y="254">02</text><text x="751" y="300">03</text><text x="825" y="188">04</text><text x="897" y="167">05</text><text x="966" y="154">06</text><text x="1059" y="97">07</text>
+  </g>
+</svg>
