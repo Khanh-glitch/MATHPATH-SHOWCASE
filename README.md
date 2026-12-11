@@ -37,6 +37,6 @@ The design separates navigation from feedback. The seven-stage path answers *whe
 
 ## What is available here
 
-This is a **public product showcase**, not the deployable application. Its tracked files are documentation, an original graphic and an already published interface image. Application code, course material, learner records and production infrastructure are not included. The linked web app is the place to use the product; some paths may require an account. No learning-outcome claims are made in this showcase.
+This is a **public product showcase**, not the deployable application. The [exact-rational technical extract](examples/exact-rationals/) shows a small part of the original number-normalization logic using synthetic inputs. The rest of the application source, course materials, learner records and production infrastructure are not included. Use the linked web app to try the product; some paths may require an account. This showcase does not make claims about learning outcomes.
 
 [Media provenance and scope](MEDIA.md)

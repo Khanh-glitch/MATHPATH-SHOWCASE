@@ -37,6 +37,6 @@ Bảy chặng trả lời câu hỏi *đi đâu*. Phản hồi, cơ chế master
 
 ## Phạm vi kho này
 
-Đây là **hồ sơ sản phẩm công khai**, không phải bản ứng dụng có thể triển khai. Kho chỉ gồm tài liệu, đồ họa trình bày và một ảnh giao diện đã đăng. Mã ứng dụng, nội dung giảng dạy, dữ liệu người học và hạ tầng vận hành không nằm trong kho. Muốn dùng sản phẩm, mở ứng dụng web ở trên; một số luồng có thể yêu cầu tài khoản. Hồ sơ không đưa ra cam kết về hiệu quả học tập.
+Đây là **hồ sơ sản phẩm công khai**, không phải bản ứng dụng có thể triển khai. [Mô-đun xử lý phân số chính xác](examples/exact-rationals/) là một trích đoạn nhỏ từ phần chuẩn hóa số, chỉ dùng dữ liệu giả lập để kiểm thử. Kho không có phần mã ứng dụng còn lại, nội dung bài học, hồ sơ người học hay hạ tầng chạy thật. Bạn có thể trải nghiệm sản phẩm trên liên kết ứng dụng; một số phần có thể cần tài khoản. Hồ sơ này không đưa ra tuyên bố về kết quả học tập.
 
 [Nguồn hình ảnh và phạm vi chia sẻ](MEDIA.md)
